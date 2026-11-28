@@ -1,0 +1,12 @@
+Version: 1.2
+
+PPU-ebc8bb5f36fd6ca4e910ba4c6d211082bfde6305:
+  "Experimental - Reserve 1 MiB at local VRAM pool end":
+    Games:
+      "Dragon Quest Heroes II: Futago no Ou to Yogen no Owari":
+        BLJM61341: [ "01.09" ]
+    Author: "izumieun"
+    Notes: "Reduces the game's local VRAM pool limit to leave at least 1 MiB at the end of mapped RSX memory. Start the game normally and load an in-game save. Experimental freeze workaround."
+    Patch Version: 1.0
+    Patch:
+      - [ be32, 0x0077ef44, 0x3cc6fff0 ]
